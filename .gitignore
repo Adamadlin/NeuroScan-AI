@@ -1,0 +1,48 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Training checkpoints
+checkpoints/
+checkpoints_*/
+*.pt
+*.pth
+
+# Generated artifacts and datasets
+artifacts/
+data/
+datasets/
+*.onnx
+*.onnx.data
+*.engine
+*.npz
+*.tif
+*.tiff
+
+# Experiment logs and generated previews
+*.log
+mri_preview.png
+validation_preview*.png
+
+# Frontend
+node_modules/
+dist/
+dist-ssr/
+.vite/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Operating system and editors
+.DS_Store
+.idea/
+.vscode//frontend.png
+
+/frontend.png
