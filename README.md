@@ -20,9 +20,9 @@ Developed by **Adam Adlin — Practical Software Engineer**
 
 ## Application Preview
 
-<p align="center">
-  <img src="docs/final_dash.webp" alt="NeuroScan AI dashboard" width="100%">
-</p>
+## Application Preview
+
+![NeuroScan AI Dashboard](docs/final_dash.webp)
 
 *Interactive MRI segmentation workspace running on NVIDIA
 Jetson Orin Nano 8GB with TensorRT-accelerated inference.*
