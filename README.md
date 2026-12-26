@@ -429,7 +429,7 @@ running Jetson backend through an SSH tunnel.
 ```text
 NeuroScan-AI/
 ├── docs/
-│   └── dashboard.webp
+│   └── final_dash.png
 ├── edge/
 │   ├── requirements.txt
 │   └── src/
