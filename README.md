@@ -21,7 +21,7 @@ Developed by **Adam Adlin — Practical Software Engineer**
 ## Application Preview
 
 <p align="center">
-  <img src="docs/dashboard.webp" alt="NeuroScan AI dashboard" width="100%">
+  <img src="docs/final_dash.webp" alt="NeuroScan AI dashboard" width="100%">
 </p>
 
 *Interactive MRI segmentation workspace running on NVIDIA
